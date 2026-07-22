@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  A Two-Stage Cascaded Neural Network for Automated Cancer Detection and Subtype Categorization"
+  A Two-Stage Cascaded Neural Network for Automated Cancer Detection and Subtype Categorization
 </p>
 
 ---
