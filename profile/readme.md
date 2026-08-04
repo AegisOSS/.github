@@ -22,7 +22,7 @@ We welcome contributions of all sizes. Whether you're fixing a bug, adding a new
 
 ## Community
 
-🐛 <a href="https://github.com/AegisOSS/.github/issues">Issue Tracker</a> · 💬 <a href="https://github.com/AegisOSS/.github/discussions">Discussions</a> </p>
+<p align="center"> 🐛 <a href="https://github.com/AegisOSS/.github/issues">Issue Tracker</a> · 💬 <a href="https://github.com/AegisOSS/.github/discussions">Discussions</a>  · 🤗 <a href="https://huggingface.co/AegisOSS">HuggingFace</a> </p>
 
 ---
 
