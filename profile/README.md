@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/AegisOSS/Aegis-macOS/main/Aegis.png" width="128" alt="Aegis"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/AegisOSS/Aegis-macOS/main/assets/Aegis.png" width="128" alt="Aegis"></p>
 <h1 align="center">AegisOSS</h1>
 <p align="center">Open-source tools for computational pathology research</p>
 
